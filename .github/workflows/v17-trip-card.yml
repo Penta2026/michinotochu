@@ -35,7 +35,7 @@ jobs:
   card:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
-    # Verify regional arrival data, unchanged cache reuse, and existing features.
+    # Verify existing landmark vicinity policy, regional data and cache reuse.
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
