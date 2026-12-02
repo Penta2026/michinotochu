@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "prefecture": "広島県",
   "reviewed": "2026-12-02",
-  "policy": "名所位置と到着位置を分離。到着位置が未確定の候補は公開DBに入れない。二輪専用は明記、それ以外は現地規則優先。",
+  "policy": "名所位置と到着位置を分離。駐車場・入口の資料座標、または車で訪問できる施設の公式案内地点と近接駐車情報を照合。公式案内地点は駐車場中心を意味しない。歩行時間の未計測は明記。通行制限やアクセス不明は非公開。",
   "items": [
     {
       "id": "REG-HR-001",
@@ -29,15 +29,20 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "駐車場あり。駐車位置・徒歩時間未確認。",
+      "access": "庄原観光協会と紅葉情報で駐車案内が一致しない。路上離合場所を駐車場所に指定しない。",
       "arrivalPointType": "天満神社見学駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/1328/",
       "accessSourceUrl": "https://www.shobara-info.com/spot/2927",
       "walkMinutes": null,
-      "reviewStatus": "駐車・入口座標確認待ち",
+      "reviewStatus": "駐車案内不一致・保留",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "庄原観光協会と紅葉情報で駐車案内が一致しない。路上離合場所を駐車場所に指定しない。",
+      "reviewSources": [
+        "https://www.shobara-info.com/spot/2927",
+        "https://www.walkerplus.com/event/ar0834e618484/data.html"
+      ]
     },
     {
       "id": "REG-HR-002",
@@ -64,7 +69,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "駐車場15台。石段あり。駐車位置未確認。",
+      "access": "公式案内：15台の駐車場、石段を上った場所に桜。駐車場と石段入口の座標未確認。",
       "arrivalPointType": "円正寺参拝駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/1323/",
       "accessSourceUrl": "https://www.shobara-info.com/spot/311",
@@ -72,7 +77,11 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "公式案内：15台の駐車場、石段を上った場所に桜。駐車場と石段入口の座標未確認。",
+      "reviewSources": [
+        "https://dive-hiroshima.com/explore/1323/"
+      ]
     },
     {
       "id": "REG-HR-003",
@@ -107,7 +116,8 @@
       "reviewStatus": "到着位置資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "official_parking_guide"
     },
     {
       "id": "REG-HR-004",
@@ -134,7 +144,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "駐車場10台。収蔵庫は休館日・入館時間あり。駐車座標未確認。",
+      "access": "公式案内：10台の駐車場。中腹に駐車場があるとの訪問情報。車道の到達位置未確認。",
       "arrivalPointType": "古保利薬師収蔵庫駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/1631/",
       "accessSourceUrl": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1773.html",
@@ -142,7 +152,12 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "公式案内：10台の駐車場。中腹に駐車場があるとの訪問情報。車道の到達位置未確認。",
+      "reviewSources": [
+        "https://dive-hiroshima.com/explore/1631/",
+        "https://sji.mints.ne.jp/2013/07/25/%E5%8F%A4%E4%BF%9D%E5%88%A9%E3%80%80%E3%81%93%E3%81%BB%E3%82%8A%E3%80%80%E8%96%AC%E5%B8%AB%E5%8F%8E%E8%94%B5%E5%BA%AB/"
+      ]
     },
     {
       "id": "REG-HR-005",
@@ -169,7 +184,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "専用駐車場から約5分。墓所側への車両進入は避ける。駐車座標未確認。",
+      "access": "観光協会VR案内：最寄り駐車場4～5台、墓所へ徒歩5分。駐車場座標未確認。",
       "arrivalPointType": "毛利元就墓所入口駐車場",
       "sourceUrl": "https://akitakata-kankou.jp/touristspot/480/",
       "accessSourceUrl": "https://akitakata-kankou.jp/vtour/",
@@ -177,7 +192,11 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "観光協会VR案内：最寄り駐車場4～5台、墓所へ徒歩5分。駐車場座標未確認。",
+      "reviewSources": [
+        "https://akitakata-kankou.jp/vtour/?lctr=so_off%2Csdp_on%2Cdir_pbhide_on&nav_m_hide_gohome=on&nologo=on&s=scene_yuishoan"
+      ]
     },
     {
       "id": "REG-HR-006",
@@ -195,24 +214,25 @@
       "summary": "米見山の紙ヒコーキ専用タワー。",
       "spotLat": 34.775608,
       "spotLng": 133.32253,
-      "lat": null,
-      "lng": null,
-      "latRaw": "",
-      "lngRaw": "",
+      "lat": 34.775608,
+      "lng": 133.32253,
+      "latRaw": "34.775608",
+      "lngRaw": "133.32253",
       "navMode": "coord",
       "navQuery": "",
       "navQueryYahoo": "",
-      "bikeStop": "確認保留",
-      "gacha": "除外（到着位置未確認）",
-      "access": "無料駐車場30台。冬季12～2月は営業休止。駐車座標未確認。",
-      "arrivalPointType": "米見山山頂公園駐車場",
+      "bikeStop": "駐車場あり・二輪条件は現地確認",
+      "gacha": "候補",
+      "access": "タワー管理者は駐車場から徒歩すぐと案内。山頂公園の公式地図位置を案内地点とする（駐車場中心ではない）。12月～3月初旬は冬季休館。",
+      "arrivalPointType": "米見山山頂公園・公式案内地点",
       "sourceUrl": "https://dive-hiroshima.com/explore/1354/",
-      "accessSourceUrl": "https://jkougen.jp/kankou/spot-info/kamihikoki-tower/",
+      "accessSourceUrl": "https://www.oriplane.com/tower",
       "walkMinutes": null,
-      "reviewStatus": "駐車・入口座標確認待ち",
+      "reviewStatus": "公式案内地点・近接駐車資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "official_site"
     },
     {
       "id": "REG-HR-007",
@@ -239,7 +259,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "町営駐車場あり。古城山展望台は約30分のため対象外。寺院への駐車位置・徒歩時間未確認。",
+      "access": "保全会の案内で今高野山観光客駐車場を特定。住所情報に差があり座標未確認。古城山頂上は対象外。",
       "arrivalPointType": "今高野山観光客駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/2478/",
       "accessSourceUrl": "https://www.imakouya.nss55.net/access.html",
@@ -247,7 +267,12 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "保全会の案内で今高野山観光客駐車場を特定。住所情報に差があり座標未確認。古城山頂上は対象外。",
+      "reviewSources": [
+        "https://www.imakouya.nss55.net/access.html",
+        "https://dive-hiroshima.com/explore/2462/"
+      ]
     },
     {
       "id": "REG-HR-008",
@@ -265,24 +290,25 @@
       "summary": "初夏のアジサイが見どころの寺。",
       "spotLat": 34.5895216,
       "spotLng": 133.0323451,
-      "lat": null,
-      "lng": null,
-      "latRaw": "",
-      "lngRaw": "",
+      "lat": 34.5895216,
+      "lng": 133.0323451,
+      "latRaw": "34.5895216",
+      "lngRaw": "133.0323451",
       "navMode": "coord",
       "navQuery": "",
       "navQueryYahoo": "",
-      "bikeStop": "確認保留",
-      "gacha": "除外（到着位置未確認）",
-      "access": "駐車場50台。駐車位置未確認。",
-      "arrivalPointType": "康徳寺参拝駐車場",
+      "bikeStop": "駐車場あり・二輪条件は現地確認",
+      "gacha": "候補",
+      "access": "公式案内に駐車場50台。駐車場にもアジサイが植栽されているとの訪問情報。寺院の公式地図位置（駐車場中心ではない）。",
+      "arrivalPointType": "康徳寺・公式案内地点",
       "sourceUrl": "https://dive-hiroshima.com/explore/1359/",
-      "accessSourceUrl": "https://dive-hiroshima.com/explore/1359/",
+      "accessSourceUrl": "https://fukuyama-2shin.com/archives/39375",
       "walkMinutes": null,
-      "reviewStatus": "駐車・入口座標確認待ち",
+      "reviewStatus": "公式案内地点・近接駐車資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "official_site"
     },
     {
       "id": "REG-HR-009",
@@ -309,15 +335,20 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "公式地図は龍王荘側。無料駐車場30台。上流の滝までの徒歩時間・駐車位置未確認。",
+      "access": "2025年2月7日付の観光協会告知に龍王荘から先の立入禁止。2026年イベント情報もあるが全面解除の確認ができないため保留。",
       "arrivalPointType": "三郎の滝・龍王荘側駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/167/",
       "accessSourceUrl": "https://fuchu-kanko.jp/recommended/recommended-921/",
       "walkMinutes": null,
-      "reviewStatus": "駐車・入口座標確認待ち",
+      "reviewStatus": "立入制限解除未確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "2025年2月7日付の観光協会告知に龍王荘から先の立入禁止。2026年イベント情報もあるが全面解除の確認ができないため保留。",
+      "reviewSources": [
+        "https://fuchu-kanko.jp/post-8510/",
+        "https://wink-jaken.com/go-out/20251024-02/"
+      ]
     },
     {
       "id": "REG-HR-010",
@@ -344,7 +375,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "府中公園側から回り、変電所前の指定駐車場を使用。座標未確認。",
+      "access": "無料駐車場の案内あり。変電所前の駐車場の座標が未確認。",
       "arrivalPointType": "首無地蔵専用駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/166/",
       "accessSourceUrl": "https://fuchu-kanko.jp/recommended/recommended-879/",
@@ -352,7 +383,11 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "無料駐車場の案内あり。変電所前の駐車場の座標が未確認。",
+      "reviewSources": [
+        "https://www.tabiinfo.net/spot/detail?id=34371"
+      ]
     },
     {
       "id": "REG-HR-011",
@@ -388,7 +423,8 @@
       "hyakusen": "",
       "hyakusenCategory": "",
       "regionLocal": true,
-      "walkSourceUrl": "https://www.bm-peekaboo.com/information/7828/"
+      "walkSourceUrl": "https://www.bm-peekaboo.com/information/7828/",
+      "arrivalPrecision": "parking_reference"
     },
     {
       "id": "REG-HR-012",
@@ -415,7 +451,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "駐車場30台。本丸まで徒歩約7分との訪問情報あり。駐車座標未確認。",
+      "access": "市公式の駐車場30台、訪問情報で本丸へ徒歩5～7分。駐車場の中心または入口座標は未確認。市の地図は公園地点。",
       "arrivalPointType": "亀居公園駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/1475/",
       "accessSourceUrl": "https://www.city.otake.hiroshima.jp/miryoku/sightseeing/1456034532148.html",
@@ -423,7 +459,12 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "市公式の駐車場30台、訪問情報で本丸へ徒歩5～7分。駐車場の中心または入口座標は未確認。市の地図は公園地点。",
+      "reviewSources": [
+        "https://www.city.otake.hiroshima.jp/soshiki/somu/sangyoshinko/gyomu/kanko/1456034513624.html",
+        "https://www.nightview.info/detail/kameipark/"
+      ]
     },
     {
       "id": "REG-HR-013",
@@ -458,7 +499,8 @@
       "reviewStatus": "到着位置資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "parking_reference"
     },
     {
       "id": "REG-HR-014",
@@ -485,7 +527,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "一般駐車場30台。山門横は身障者用。一般駐車場の位置・徒歩時間未確認。",
+      "access": "東広島観光案内は一般駐車場20台。山門横の障害者用と区別が必要。山頂駐車場から徒歩3分との案内あり。一般用座標未確認。",
       "arrivalPointType": "竹林寺一般参拝駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/1209/",
       "accessSourceUrl": "https://higashihiroshima-kanko.jp/spot/chikurinji/",
@@ -493,7 +535,12 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "東広島観光案内は一般駐車場20台。山門横の障害者用と区別が必要。山頂駐車場から徒歩3分との案内あり。一般用座標未確認。",
+      "reviewSources": [
+        "https://higashihiroshima-kanko.jp/spot/chikurinji/",
+        "https://next.jorudan.co.jp/trv/hiroshima/3017.html"
+      ]
     },
     {
       "id": "REG-HR-015",
@@ -520,7 +567,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "県道33号沿いに駐車場。滝は県道から約200m。駐車位置未確認。",
+      "access": "観光協会公式の地図座標34.45280783919734,132.94628150761127は滝の案内地点。駐車場は県道33号沿い、滝は県道から約200m。駐車座標未確認。",
       "arrivalPointType": "瀑雪の滝駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/1253/",
       "accessSourceUrl": "https://www.mihara-kankou.com/sightseeing/1053",
@@ -528,7 +575,12 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "観光協会公式の地図座標34.45280783919734,132.94628150761127は滝の案内地点。駐車場は県道33号沿い、滝は県道から約200m。駐車座標未確認。",
+      "reviewSources": [
+        "https://www.mihara-kankou.com/sightseeing/1053",
+        "https://www.city.mihara.hiroshima.jp/soshiki/25/hongou-bakusetsu.html"
+      ]
     },
     {
       "id": "REG-HR-016",
@@ -563,7 +615,8 @@
       "reviewStatus": "到着位置資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "official_parking_guide"
     },
     {
       "id": "REG-HR-017",
@@ -579,26 +632,27 @@
       "featureLabel": "展望",
       "scenery": "海・展望",
       "summary": "豊島の山頂付近から瀬戸内の島々を眺望。",
-      "spotLat": 34.1748382,
-      "spotLng": 132.7975891,
-      "lat": null,
-      "lng": null,
-      "latRaw": "",
-      "lngRaw": "",
+      "spotLat": 34.166945,
+      "spotLng": 132.782827,
+      "lat": 34.166945,
+      "lng": 132.782827,
+      "latRaw": "34.166945",
+      "lngRaw": "132.782827",
       "navMode": "coord",
       "navQuery": "",
       "navQueryYahoo": "",
-      "bikeStop": "確認保留",
-      "gacha": "除外（到着位置未確認）",
-      "access": "駐車場7台。狭路注意。駐車座標未確認。",
-      "arrivalPointType": "十文字山公園展望台駐車場",
-      "sourceUrl": "https://dive-hiroshima.com/explore/1082/",
-      "accessSourceUrl": "https://yamap.com/mountains/3001",
+      "bikeStop": "駐車場あり・二輪条件は現地確認",
+      "gacha": "候補",
+      "access": "呉市観光サイトの車向け経路案内座標を使用。山頂公園内に無料駐車場7台。狭路・草木に注意。駐車場中心は未確認。旧候補位置は別地点の可能性があるため差し替え。",
+      "arrivalPointType": "十文字山公園展望台・呉市公式経路案内地点",
+      "sourceUrl": "https://kure-trip.jp/spots/75",
+      "accessSourceUrl": "https://dive-hiroshima.com/explore/1082/",
       "walkMinutes": null,
-      "reviewStatus": "駐車・入口座標確認待ち",
+      "reviewStatus": "公式案内地点・近接駐車資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "official_site"
     },
     {
       "id": "REG-HR-018",
@@ -616,24 +670,25 @@
       "summary": "陀峯山の山頂から瀬戸内海を望む。",
       "spotLat": 34.1509114,
       "spotLng": 132.4683119,
-      "lat": null,
-      "lng": null,
-      "latRaw": "",
-      "lngRaw": "",
+      "lat": 34.1509114,
+      "lng": 132.4683119,
+      "latRaw": "34.1509114",
+      "lngRaw": "132.4683119",
       "navMode": "coord",
       "navQuery": "",
       "navQueryYahoo": "",
-      "bikeStop": "確認保留",
-      "gacha": "除外（到着位置未確認）",
-      "access": "車道で山頂へ。駐車場約20台。駐車座標未確認。",
-      "arrivalPointType": "陀峯山山頂駐車場",
+      "bikeStop": "駐車場あり・二輪条件は現地確認",
+      "gacha": "候補",
+      "access": "山頂まで車道あり、駐車場約20台。山頂展望台の公式地図位置（駐車場中心ではない）。狭い道に注意。",
+      "arrivalPointType": "陀峯山山頂・公式案内地点",
       "sourceUrl": "https://dive-hiroshima.com/explore/1186/",
-      "accessSourceUrl": "https://kanko.travel.rakuten.co.jp/hiroshima/spot/S34011457.html",
+      "accessSourceUrl": "https://halpine.sakura.ne.jp/%E5%80%8B%E4%BA%BA%E5%B1%B1%E8%A1%8C%E3%83%BB%E9%99%80%E5%B3%AF%E5%B1%B1/",
       "walkMinutes": null,
-      "reviewStatus": "駐車・入口座標確認待ち",
+      "reviewStatus": "公式案内地点・近接駐車資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "official_site"
     },
     {
       "id": "REG-HR-019",
@@ -651,24 +706,25 @@
       "summary": "大崎上島の高台から多島美を眺める。",
       "spotLat": 34.2264071,
       "spotLng": 132.9058879,
-      "lat": null,
-      "lng": null,
-      "latRaw": "",
-      "lngRaw": "",
+      "lat": 34.2264071,
+      "lng": 132.9058879,
+      "latRaw": "34.2264071",
+      "lngRaw": "132.9058879",
       "navMode": "coord",
       "navQuery": "",
       "navQueryYahoo": "",
-      "bikeStop": "確認保留",
-      "gacha": "除外（到着位置未確認）",
-      "access": "第一展望台付近に第1駐車場。島へのフェリー利用が必要。駐車座標未確認。",
-      "arrivalPointType": "神峰山第1駐車場",
+      "bikeStop": "駐車場あり・二輪条件は現地確認",
+      "gacha": "候補",
+      "access": "観光公式サイトの第一展望台付近案内位置。第1駐車場10台。第一展望台を目的とし、山頂登山は対象外。フェリー必要。駐車場中心未確認。",
+      "arrivalPointType": "神峰山第一展望台周辺・公式案内地点",
       "sourceUrl": "https://dive-hiroshima.com/explore/126/",
       "accessSourceUrl": "https://www.pref.hiroshima.lg.jp/site/setonaikai-np-hiroshima/setonaikai1-22kannomineyama.html",
       "walkMinutes": null,
-      "reviewStatus": "駐車・入口座標確認待ち",
+      "reviewStatus": "公式案内地点・近接駐車資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "official_site"
     },
     {
       "id": "REG-HR-020",
@@ -703,7 +759,8 @@
       "reviewStatus": "到着位置資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "parking_reference"
     },
     {
       "id": "REG-HR-021",
@@ -730,7 +787,7 @@
       "navQueryYahoo": "",
       "bikeStop": "確認保留",
       "gacha": "除外（到着位置未確認）",
-      "access": "有料駐車場28台。園内徒歩時間・駐車座標未確認。",
+      "access": "坂町公式：駐車場28台、有料、7～22時。園内の駐車場位置と展望台までの歩行時間未確認。",
       "arrivalPointType": "坂町横浜公園駐車場",
       "sourceUrl": "https://dive-hiroshima.com/explore/1200/",
       "accessSourceUrl": "https://www.town.saka.lg.jp/2023/04/07/%E6%A8%AA%E6%B5%9C%E5%85%AC%E5%9C%92/",
@@ -738,7 +795,11 @@
       "reviewStatus": "駐車・入口座標確認待ち",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "reviewNote": "坂町公式：駐車場28台、有料、7～22時。園内の駐車場位置と展望台までの歩行時間未確認。",
+      "reviewSources": [
+        "https://www.town.saka.lg.jp/2023/04/07/%E6%A8%AA%E6%B5%9C%E5%85%AC%E5%9C%92/"
+      ]
     },
     {
       "id": "REG-HR-022",
@@ -773,7 +834,8 @@
       "reviewStatus": "到着位置資料確認",
       "hyakusen": "",
       "hyakusenCategory": "",
-      "regionLocal": true
+      "regionLocal": true,
+      "arrivalPrecision": "parking_reference"
     }
   ]
 }

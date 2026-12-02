@@ -1,6 +1,6 @@
 const {test,expect}=require('@playwright/test');
 const audit=require('../docs/regional_hiroshima_review.json');
-test('22 reviewed records, only six with grounded arrival positions join live landmark data',async({page,context})=>{
+test('22 reviewed records, reviewed arrival and official site positions join live landmark data',async({page,context})=>{
  await page.goto('http://127.0.0.1:8765/');
  await page.waitForFunction(()=>window.MICHI_APP_BUILD==='17'&&!!navigator.serviceWorker.controller&&!document.body.classList.contains('pwa-starting'));
  const data=await page.evaluate(()=>({
@@ -11,8 +11,10 @@ test('22 reviewed records, only six with grounded arrival positions join live la
   candidates:detourAllSpots().filter(p=>p.regionLocal).map(p=>p.id),
   ids:new Set(APP_DATA.landmarks.map(p=>p.id)).size
  }));
- expect(audit.items).toHaveLength(22);expect(data.regional).toHaveLength(6);expect(data.h).toBe(117);
- expect(data.all).toBe(3769);expect(data.meta).toBe(3769);expect(data.ids).toBe(data.all);
+ expect(audit.items).toHaveLength(22);expect(data.regional).toHaveLength(11);expect(data.h).toBe(122);
+ expect(data.all).toBe(3774);expect(data.meta).toBe(3774);expect(data.ids).toBe(data.all);
+ expect(data.regional.filter(p=>p.arrivalPrecision==='official_site')).toHaveLength(5);
+ expect(data.regional.find(p=>p.id==='REG-HR-017').lat).toBe(34.166945);
  expect(data.candidates.sort()).toEqual(data.regional.map(p=>p.id).sort());
  for(const p of audit.items.filter(p=>p.gacha.includes('除外'))){expect(data.regional.some(q=>q.id===p.id)).toBe(false);expect(p.lat).toBeNull();}
  for(const p of data.regional){expect(p.navMode).toBe('coord');expect(p.lat).toBeGreaterThan(34);expect(p.lng).toBeGreaterThan(132);expect(p.sourceUrl).toMatch(/^https:/);expect(p.accessSourceUrl).toMatch(/^https:/);}
@@ -21,6 +23,6 @@ test('22 reviewed records, only six with grounded arrival positions join live la
  await page.evaluate(()=>{showView('nearby');setOrigin('nearby',34.4,132.5,'試験');document.getElementById('nearbyDistFree').value='5';document.getElementById('nearbyType').value='B';runNearby();});
  expect(await page.evaluate(()=>window._nearby.list.some(p=>p.name==='水分峡森林公園'))).toBe(true);
  await context.setOffline(true);await page.reload();await page.waitForFunction(()=>window.MICHI_APP_BUILD==='17'&&!document.body.classList.contains('pwa-starting'));
- expect(await page.evaluate(()=>APP_DATA.landmarks.filter(p=>p.regionLocal).length)).toBe(6);
+ expect(await page.evaluate(()=>APP_DATA.landmarks.filter(p=>p.regionLocal).length)).toBe(11);
  await context.setOffline(false);
 });
