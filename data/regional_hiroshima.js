@@ -25,7 +25,7 @@
     "navMode": "coord",
     "navQuery": "",
     "navQueryYahoo": "",
-    "bikeStop": "駐車場あり・二輪条件は現地確認",
+    "bikeStop": "二輪専用駐車スペースあり",
     "gacha": "候補",
     "access": "作木町下作木713。二輪専用スペースあり。徒歩約15分・約500m、一部急な階段。",
     "arrivalPointType": "常清滝駐車場",
@@ -62,15 +62,16 @@
     "navQueryYahoo": "",
     "bikeStop": "駐車場あり・二輪条件は現地確認",
     "gacha": "候補",
-    "access": "公園駐車場から大頭神社境内を経由して滝へ。参拝者専用区画と区別。徒歩時間は現地で確認。",
+    "access": "公園駐車場から雄滝まで徒歩約5分との訪問情報あり。大頭神社境内経由。秋祭り時の利用制限に注意。",
     "arrivalPointType": "妹背の滝公園駐車場",
     "sourceUrl": "https://dive-hiroshima.com/explore/1442/",
     "accessSourceUrl": "https://tozanguchi-p.com/imose_p/",
-    "walkMinutes": null,
+    "walkMinutes": 5,
     "reviewStatus": "到着位置資料確認",
     "hyakusen": "",
     "hyakusenCategory": "",
-    "regionLocal": true
+    "regionLocal": true,
+    "walkSourceUrl": "https://www.bm-peekaboo.com/information/7828/"
   },
   {
     "id": "REG-HR-013",
@@ -143,6 +144,41 @@
     "regionLocal": true
   },
   {
+    "id": "REG-HR-020",
+    "name": "水分峡森林公園",
+    "prefecture": "広島県",
+    "municipality": "府中町",
+    "district": "石コロヒ",
+    "area": "中国",
+    "category": "渓谷・公園",
+    "level": "B",
+    "groupName": "寄り道スポット",
+    "featureCategory": "park",
+    "featureLabel": "公園",
+    "scenery": "渓谷・公園",
+    "summary": "渓谷沿いの森林公園。入口付近から散策。",
+    "spotLat": 34.4100291,
+    "spotLng": 132.5222447,
+    "lat": 34.4081111,
+    "lng": 132.5179444,
+    "latRaw": "34.4081111",
+    "lngRaw": "132.5179444",
+    "navMode": "coord",
+    "navQuery": "",
+    "navQueryYahoo": "",
+    "bikeStop": "駐車場あり・二輪条件は現地確認",
+    "gacha": "候補",
+    "access": "公式案内は入口駐車場・管理棟。奥の滝や展望台までの徒歩時間は未確認。入口周辺を対象。 駐車場開場時間に注意。",
+    "arrivalPointType": "水分峡森林公園入口駐車場",
+    "sourceUrl": "https://dive-hiroshima.com/explore/1984/",
+    "accessSourceUrl": "https://tozanguchi-p.com/mikumari_p/",
+    "walkMinutes": 0,
+    "reviewStatus": "到着位置資料確認",
+    "hyakusen": "",
+    "hyakusenCategory": "",
+    "regionLocal": true
+  },
+  {
     "id": "REG-HR-022",
     "name": "絵下山公園",
     "prefecture": "広島県",
@@ -180,6 +216,6 @@
 ];
  const ids=new Set(D.landmarks.map(x=>x.id));let added=0;
  for(const x of items){if(ids.has(x.id)||D.landmarks.some(y=>y.name===x.name&&y.prefecture===x.prefecture))continue;D.landmarks.push(x);ids.add(x.id);added++;}
- for(const m of [D.meta,window.DATA_META])if(m){m.spots+=added;m.detour+=added;m.activeSpots+=added;}
+ for(const m of new Set([D.meta,window.DATA_META]))if(m){m.spots+=added;m.detour+=added;m.activeSpots+=added;}
  window.MICHI_REGIONAL_HIROSHIMA=Object.freeze(items);
 })();
