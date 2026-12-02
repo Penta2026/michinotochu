@@ -36,10 +36,11 @@
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
       "reviewStatus": "candidate_coordinate_ready",
-      "gacha": "未登録（収集台帳）",
+      "gacha": "検証DB登録対象",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "staging"
     },
     {
       "id": "REG-YG-002",
@@ -69,10 +70,11 @@
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
       "reviewStatus": "candidate_coordinate_ready",
-      "gacha": "未登録（収集台帳）",
+      "gacha": "検証DB登録対象",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "staging"
     },
     {
       "id": "REG-YG-003",
@@ -102,10 +104,11 @@
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
       "reviewStatus": "candidate_coordinate_ready",
-      "gacha": "未登録（収集台帳）",
+      "gacha": "検証DB登録対象",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "staging"
     },
     {
       "id": "REG-YG-004",
@@ -135,10 +138,11 @@
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
       "reviewStatus": "candidate_coordinate_ready",
-      "gacha": "未登録（収集台帳）",
+      "gacha": "検証DB登録対象",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "staging"
     },
     {
       "id": "REG-YG-005",
@@ -168,10 +172,11 @@
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
       "reviewStatus": "candidate_coordinate_ready",
-      "gacha": "未登録（収集台帳）",
+      "gacha": "検証DB登録対象",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "staging"
     },
     {
       "id": "REG-YG-006",
@@ -201,10 +206,11 @@
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
       "reviewStatus": "candidate_coordinate_ready",
-      "gacha": "未登録（収集台帳）",
+      "gacha": "検証DB登録対象",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "staging"
     },
     {
       "id": "REG-YG-007",
@@ -234,10 +240,11 @@
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
       "reviewStatus": "candidate_coordinate_ready",
-      "gacha": "未登録（収集台帳）",
+      "gacha": "検証DB登録対象",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "staging"
     },
     {
       "id": "REG-YG-008",
@@ -266,11 +273,12 @@
       "coordinateMethod": "出典の掲載座標・周辺地点",
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
-      "reviewStatus": "candidate_coordinate_ready",
+      "reviewStatus": "hold_seasonal_closure",
       "gacha": "未登録（収集台帳）",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "hold"
     },
     {
       "id": "REG-YG-009",
@@ -300,10 +308,11 @@
       "walkMinutes": null,
       "bikeStop": "駐車案内参照・現地規則優先",
       "reviewStatus": "candidate_coordinate_ready",
-      "gacha": "未登録（収集台帳）",
+      "gacha": "検証DB登録対象",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "staging"
     },
     {
       "id": "REG-YG-010",
@@ -336,7 +345,8 @@
       "gacha": "未登録（収集台帳）",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "hold"
     },
     {
       "id": "REG-YG-011",
@@ -369,7 +379,8 @@
       "gacha": "未登録（収集台帳）",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "hold"
     },
     {
       "id": "REG-YG-012",
@@ -402,7 +413,8 @@
       "gacha": "未登録（収集台帳）",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "hold"
     },
     {
       "id": "REG-YG-013",
@@ -435,7 +447,8 @@
       "gacha": "未登録（収集台帳）",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "hold"
     },
     {
       "id": "REG-YG-014",
@@ -468,7 +481,8 @@
       "gacha": "未登録（収集台帳）",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "hold"
     },
     {
       "id": "REG-YG-015",
@@ -501,7 +515,8 @@
       "gacha": "未登録（収集台帳）",
       "checked": "2026-12-02",
       "regionLocal": true,
-      "existingExactNameMatch": false
+      "existingExactNameMatch": false,
+      "registrationStatus": "hold"
     }
   ]
 }

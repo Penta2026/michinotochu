@@ -1,10 +1,15 @@
 {
   "appVersion": "17",
   "dbVersion": "2",
-  "spots": 3784,
+  "spots": 3807,
   "roadStations": 1234,
   "dataFile": "data/app_data.js",
   "updated": "2026-12-02",
   "buildType": "PWA version 17",
-  "regionalSupplement": "data/regional_hiroshima.js"
+  "regionalSupplement": "data/regional_hiroshima.js",
+  "regionalSupplements": [
+    "data/regional_hiroshima.js",
+    "data/regional_yamaguchi.js",
+    "data/regional_okayama.js"
+  ]
 }
