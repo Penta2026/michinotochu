@@ -6,13 +6,18 @@ test('22 reviewed records, existing name-search and vicinity policy join live la
  const data=await page.evaluate(()=>({
   all:APP_DATA.landmarks.length,
   meta:APP_DATA.meta.spots,
+  standard:APP_DATA.meta.standard,detour:APP_DATA.meta.detour,
+  seasons:APP_DATA.landmarks.filter(p=>p.regionLocal).map(p=>[p.id,seasonMatch(p,'春'),seasonMatch(p,'秋'),detourGenreMatch(p,'view')]),
   h:APP_DATA.landmarks.filter(p=>p.prefecture==='広島県').length,
   regional:APP_DATA.landmarks.filter(p=>p.regionLocal),
   candidates:detourAllSpots().filter(p=>p.regionLocal).map(p=>p.id),
   ids:new Set(APP_DATA.landmarks.map(p=>p.id)).size
  }));
  expect(audit.items).toHaveLength(22);expect(data.regional).toHaveLength(21);expect(data.h).toBe(132);
- expect(data.all).toBe(3784);expect(data.meta).toBe(3784);expect(data.ids).toBe(data.all);
+ expect(data.all).toBe(3784);expect(data.meta).toBe(3784);expect(data.standard).toBe(1449);expect(data.detour).toBe(2335);
+ expect(data.regional.filter(p=>p.level==='A')).toHaveLength(6);expect(data.regional.filter(p=>p.level==='B')).toHaveLength(15);
+ for(const p of data.regional)expect(p.groupName).toBe(p.level==='A'?'定番スポット':'寄り道スポット');
+ expect(data.seasons.find(p=>p[0]==='REG-HR-001')[2]).toBe(true);expect(data.seasons.find(p=>p[0]==='REG-HR-002')[1]).toBe(true);expect(data.seasons.find(p=>p[0]==='REG-HR-016')[3]).toBe(true);expect(data.ids).toBe(data.all);
  expect(data.regional.filter(p=>p.arrivalPrecision==='official_site')).toHaveLength(5);
  expect(data.regional.find(p=>p.id==='REG-HR-017').lat).toBe(34.166945);
  expect(data.candidates.sort()).toEqual(data.regional.map(p=>p.id).sort());
