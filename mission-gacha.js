@@ -1,6 +1,6 @@
 /* Travel mission gacha within road-station sugoroku. No route, GPS or camera access. */
 (function(root){"use strict";
-const BUILD="18";
+const BUILD="19";
 const BASE=Object.freeze([
   "その土地っぽいお菓子を1つ探す",
   "1000円以内で一番気になったものを選ぶ",

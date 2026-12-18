@@ -1,12 +1,12 @@
 /* Travel card: entirely local Canvas artwork; no remote assets or trip upload. */
 (function(){
 "use strict";
-const BUILD="18";
+const BUILD="19";
 // A local, approved countryside illustration; all text is rendered by Canvas.
 const artwork=new Image();
 const ready=new Promise(resolve=>{artwork.onload=()=>resolve(true);artwork.onerror=()=>resolve(false);artwork.src="./assets/trip-card-detour.jpg";});
 function artworkAvailable(){return artwork.complete&&artwork.naturalWidth>0;}
-function modeTitle(data){return data.mode==="sug"?"道の駅すごろく":"行先ガチャ";}
+function modeTitle(data){return data.mode==="sug"?"道の駅すごろく":data.mode==="ride"?"今日の走り方":"行先ガチャ";}
 const palettes={
  road:{label:"道の駅",sky:"#dce9df",far:"#adc1b2",mid:"#819e85",near:"#4b7560",ground:"#a9b88c",accent:"#47745d"},
  sea:{label:"海",sky:"#d8edf0",far:"#a5c8cc",mid:"#72a8ad",near:"#427982",ground:"#a2b7a5",accent:"#397d87"},
