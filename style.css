@@ -701,3 +701,20 @@ body.pwa-starting .current-destination-header{pointer-events:none}
 /* Ver9 local travel card preview */
 .current-trip-card-button{display:block;width:100%;margin-top:8px;border:1px solid #b8d0c1;border-radius:8px;background:#f4f8f4;color:#244b3f;font:inherit;font-weight:700;min-height:42px;cursor:pointer}
 .trip-card-dialog{max-width:850px;margin:auto}.trip-card-dialog h2{margin:0 0 6px}.trip-card-actions{display:flex;gap:8px;margin:10px 0}.trip-card-actions button{flex:1;min-width:0;min-height:44px;border:1px solid #c4d5c9;border-radius:9px;background:#f1f5ef;color:#244b3f;font:inherit;font-weight:700;cursor:pointer}.trip-card-actions button:first-child{background:#315d4d;color:white}.trip-card-actions button:disabled{opacity:.48;cursor:default}.trip-card-dialog canvas{display:block;width:auto;height:auto;max-width:100%;max-height:55vh;margin:auto;border:1px solid #d9ded5;border-radius:6px}.trip-card-dialog #tripCardStatus{font-size:12px;color:#576c61;margin:8px 0}
+
+/* Mission gacha within road-station sugoroku */
+.mission-gacha-panel{--accent:#b66c16;--accent-soft:#fff3e2;--accent-border:#f2d2a5;margin:24px 0 0;padding:16px;border:1px solid var(--accent-border);border-radius:18px;background:#fffdfa}
+.mission-gacha-panel>h3{margin:0 0 12px;color:#825013;font-size:20px}
+.mission-gacha-panel .action-main{background:var(--accent);color:#fff}
+.mission-gacha-options{margin-top:8px}
+.mission-video-option{display:flex;align-items:center;gap:13px;cursor:pointer;min-height:62px}
+.mission-video-option input{appearance:auto;width:26px;height:26px;min-width:26px;margin:0;accent-color:var(--accent)}
+.mission-video-option strong{display:block;font-size:17px;color:#423820}
+.mission-video-option small{display:block;color:#657785;font-size:13px;line-height:1.5;margin-top:4px}
+#missionPoolSize{margin:10px 0 0;color:#785217;font-weight:700}
+.mission-gacha-result{min-height:146px;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:10px}
+.mission-gacha-result:not(.empty){border-color:var(--accent-border);background:linear-gradient(160deg,#fffdfa,#fff6e6)}
+.mission-gacha-result-label{font-size:13px;font-weight:800;color:#a46519;letter-spacing:.06em}
+.mission-gacha-task{margin:0;font-size:clamp(21px,4.2vw,29px);line-height:1.6;font-weight:900;color:#333b33;overflow-wrap:anywhere}
+.mission-gacha-note{font-size:12px;color:#637681;line-height:1.6;margin:14px 5px 0}
+@media(max-width:600px){.mission-gacha-panel{padding:12px}}
