@@ -331,16 +331,16 @@ body.pwa-starting .shell,body.pwa-starting .topbar,body.pwa-starting footer{poin
   background-size:cover!important;
   background-position:center!important;
 }
-.home-sprite-sug{background-image:url('assets/home/home_btn2_sugoroku.png?v=1.5.35')!important;}
-.home-sprite-dest{background-image:url('assets/home/home_btn2_destination.png?v=1.5.35')!important;}
+.home-sprite-sug{background-image:url('assets/home/home_btn2_sugoroku.webp?v=20')!important;}
+.home-sprite-dest{background-image:url('assets/home/home_btn2_destination.webp?v=20')!important;}
 .home-sprite-relay{background-image:url('assets/home/home_btn2_relay.png?v=1.5.35')!important;}
-.home-sprite-detour{background-image:url('assets/home/home_btn2_detour.png?v=1.5.35')!important;}
+.home-sprite-detour{background-image:url('assets/home/home_btn2_detour.webp?v=20')!important;}
 .home-sprite-nearby{background-image:url('assets/home/home_btn2_nearby.png?v=1.5.35')!important;}
-.home-sprite-ride{background-image:url('assets/home/home_btn2_ride_style.png?v=1.5.35')!important;}
-.home-sprite-season{background-image:url('assets/home/home_btn2_season.png?v=1.5.35')!important;}
-.home-sprite-interest{background-image:url('assets/home/home_btn2_interest.png?v=1.5.35')!important;}
-.home-sprite-saved{background-image:url('assets/home/home_btn2_saved.png?v=1.5.35')!important;}
-.home-sprite-history{background-image:url('assets/home/home_btn2_history.png?v=1.5.35')!important;}
+.home-sprite-ride{background-image:url('assets/home/home_btn2_ride_style.webp?v=20')!important;}
+.home-sprite-season{background-image:url('assets/home/home_btn2_season.webp?v=20')!important;}
+.home-sprite-interest{background-image:url('assets/home/home_btn2_interest.webp?v=20')!important;}
+.home-sprite-saved{background-image:url('assets/home/home_btn2_saved.webp?v=20')!important;}
+.home-sprite-history{background-image:url('assets/home/home_btn2_history.webp?v=20')!important;}
 
 
 /* PWA Ver1.4.0 ride style */
