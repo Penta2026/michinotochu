@@ -327,6 +327,8 @@ body.pwa-starting .shell,body.pwa-starting .topbar,body.pwa-starting footer{poin
 
 /* Home artwork: native 3:1 aspect ratio at every screen width. */
 .home-sprite{
+  /* External frame, so neither the image nor the 3:1 layout is resized. */
+  box-shadow:0 0 0 2px #fff,0 0 0 3px #38566b,0 5px 10px #173a4f50;
   aspect-ratio:3/1!important;
   height:auto!important;
   background-repeat:no-repeat!important;
