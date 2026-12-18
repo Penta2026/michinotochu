@@ -22,11 +22,12 @@ test('eight visible home buttons use new WebP artwork and are precached',()=>{
  }
 });
 test('PWA build markers agree and previous menu functionality remains',()=>{
- assert.match(html,/data-app-build="20"/);
- assert.match(sw,/const VERSION = "20"/);
- assert.match(read('app.js'),/window.MICHI_APP_BUILD="20"/);
- assert.match(read('pwa.js'),/PWA_APP_VERSION = "20"/);
- for(const name of ['trip-card.js','land-distance.js','mission-gacha.js'])assert.match(read(name),/const BUILD="20"/);
- assert.match(read('detour-enhancements.js'),/DETOUR_IMPORT_BUILD = "20"/);
- assert.equal(JSON.parse(read('data/version.json')).appVersion,'20');
+ const version=JSON.parse(read('data/version.json')).appVersion;
+ assert.ok(html.includes('data-app-build="'+version+'"'));
+ assert.ok(sw.includes('const VERSION = "'+version+'"'));
+ assert.ok(read('app.js').includes('window.MICHI_APP_BUILD="'+version+'"'));
+ assert.ok(read('pwa.js').includes('PWA_APP_VERSION = "'+version+'"'));
+ for(const name of ['trip-card.js','land-distance.js','mission-gacha.js'])assert.ok(read(name).includes('const BUILD="'+version+'"'));
+ assert.ok(read('detour-enhancements.js').includes('DETOUR_IMPORT_BUILD = "'+version+'"'));
+ assert.ok(Number(version)>=20);
 });

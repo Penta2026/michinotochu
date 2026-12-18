@@ -325,10 +325,12 @@ body.pwa-starting .shell,body.pwa-starting .topbar,body.pwa-starting footer{poin
 .detour-registered-empty{background:#f8fafb}
 .detour-registered .mapbtn{margin-top:10px;width:100%;text-align:center}
 
-/* PWA Ver1.5.35 home button artwork */
+/* Home artwork: native 3:1 aspect ratio at every screen width. */
 .home-sprite{
+  aspect-ratio:3/1!important;
+  height:auto!important;
   background-repeat:no-repeat!important;
-  background-size:cover!important;
+  background-size:contain!important;
   background-position:center!important;
 }
 .home-sprite-sug{background-image:url('assets/home/home_btn2_sugoroku.webp?v=20')!important;}
@@ -389,14 +391,12 @@ body.pwa-starting .shell,body.pwa-starting .topbar,body.pwa-starting footer{poin
 /* PWA Ver1.4.3 home touch targets */
 .home-image-grid{gap:12px 10px}
 .home-sprite{
-  aspect-ratio:2.5/1 !important;
   min-height:0;
-  background-size:100% 100% !important;
   border-radius:16px;
 }
 @media(max-width:470px){
   .home-image-grid{gap:10px 8px}
-  .home-sprite{aspect-ratio:2.45/1 !important;border-radius:13px}
+  .home-sprite{border-radius:13px}
 }
 
 
@@ -496,7 +496,6 @@ body.pwa-starting .shell,body.pwa-starting .topbar,body.pwa-starting footer{poin
     margin:0 auto;
   }
   .home-sprite{
-    aspect-ratio:2.8/1 !important;
     min-height:0;
     border-radius:15px !important;
   }
