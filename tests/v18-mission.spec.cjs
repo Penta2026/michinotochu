@@ -22,7 +22,7 @@ test('sugoroku still draws navigation mission and not the normal mission',()=>{
  const run=app.slice(app.indexOf('async function runSugoroku'),app.indexOf('function resetResult'));
  assert.match(run,/drawNavigationMission\(\)/);
  assert.match(run,/navigationMissionCard\(navigationMission\)/);
- assert.match(run,/setCurrentDestination\("sug",points,navigationMission,budget.km\)/);
+ assert.match(run,/setCurrentDestination\("sug",points,navigationMission,null\)/);
  assert.doesNotMatch(run,/travelMissionCard|sugMission|MichiMissionGacha/);
  const fn=app.match(/function drawNavigationMission\(value=Math.random\(\)\)\{[^}]*\}/)[0];
  const draw=Function(fn+';return drawNavigationMission')();
