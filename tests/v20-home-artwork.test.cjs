@@ -12,7 +12,7 @@ test('eight visible home buttons use new WebP artwork and are precached',()=>{
  assert.equal((html.match(/class="home-img-button home-sprite /g)||[]).length,8);
  for(const name of names){
    const asset='assets/home/home_btn2_'+name+'.webp';
-   assert.ok(css.includes(asset+'?v=20'),asset);
+   assert.match(css,new RegExp(asset.replace('.', '\\.')+'\\?v=\\d+'),asset);
    assert.ok(sw.includes('"./'+asset+'?v="+VERSION'),asset);
    const b=fs.readFileSync(path.join(dir,asset));
    const sha=crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');

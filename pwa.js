@@ -1,10 +1,10 @@
-/* 道の途中。 v21
+/* 道の途中。 v22
  * HTTPS配信と専用localhostプレビューでService Workerを登録する。
  * 元のローカル開発版と同じURL・ポートで同時に動かさないこと。
  * 端末内のお気に入り・旅の履歴は自動的に共有されない。
  */
 "use strict";
-const PWA_APP_VERSION = "21";
+const PWA_APP_VERSION = "22";
 const PWA_DEFAULT_DB_VERSION = "2";
 window.MICHI_PWA_BUILD=PWA_APP_VERSION;
 const PWA_HOSTED = location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1";
