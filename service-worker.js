@@ -1,6 +1,6 @@
-/* 道の途中。PWAキャッシュ (26) - 独立スコープ、他アプリのキャッシュは削除しない。 */
+/* 道の途中。PWAキャッシュ (27) - 独立スコープ、他アプリのキャッシュは削除しない。 */
 "use strict";
-const VERSION = "26";
+const VERSION = "27";
 const CACHE_PREFIX = "michinotochu-rebuilt-pwa-";
 const CACHE_NAME = CACHE_PREFIX + VERSION;
 // Generated from the tracked files; tools/update-cache-hashes.cjs checks this map.

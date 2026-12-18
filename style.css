@@ -727,3 +727,15 @@ body.pwa-starting .current-destination-header{pointer-events:none}
 .ride-interest-selection>button{margin-top:12px;width:100%}
 .ride-interest-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .interest-send-ride{border-color:#8dc5a5!important;background:#edf9f0!important;color:#246a45!important;font-weight:750;min-height:42px}
+
+/* Trip history: explicit confirmation above both history and memo screens. */
+.trip-delete-confirm{box-sizing:border-box;width:min(420px,calc(100% - 32px));max-height:calc(100% - 40px);overflow:auto;border:1px solid #efc6c1;border-radius:20px;background:#fff;padding:22px;color:var(--text);box-shadow:0 20px 64px #07192455}
+.trip-delete-confirm::backdrop{background:#152c3699}
+.trip-delete-confirm h2{margin:0 0 12px;font-size:19px}
+.trip-delete-confirm p{line-height:1.65;margin:8px 0;overflow-wrap:anywhere}
+.trip-delete-name{font-weight:800}
+#tripDeleteError{color:#a33333;font-size:13px}
+#tripDeleteError:empty{display:none}
+.trip-confirm-actions{display:flex;gap:12px;margin-top:20px}
+.trip-confirm-actions button{flex:1;min-height:46px;font-weight:800}
+.trip-history-delete{white-space:nowrap}
